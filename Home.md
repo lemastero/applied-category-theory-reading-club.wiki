@@ -9,3 +9,5 @@ Topos Institute - Applied Category Theory MIT Course 18.S097
 
 # 2020-02-25
 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf#page=13) of Seven Sketches in Compositionality
+
+[Ivano's Notes](chapter1-notes/ivano)
