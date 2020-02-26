@@ -10,4 +10,13 @@ Topos Institute - Applied Category Theory MIT Course 18.S097
 # 2020-02-25
 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf#page=13) of Seven Sketches in Compositionality
 
+Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
+* [CRDTs](https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type#State-based_CRDTs)
+* [Scala type hierarchy](https://stackoverflow.com/questions/27427172/whys-type-lattice-in-scala)
+* Propagators ([George Wilson - An Intuition for Propagators](https://www.youtube.com/watch?v=nY1BCv3xn24))
+
 [Ivano's Notes](chapter1-notes-ivano)
+
+# 2020-03-03 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf#page=13) (catch-up session)
+
+# 2020-03-10 [Chapter 2, video 1](https://www.youtube.com/watch?v=Cf3tsAeGhBg&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=3)
