@@ -1,5 +1,7 @@
 Topos Institute - Applied Category Theory MIT Course 18.S097
-[video playlist](https://www.youtube.com/watch?v=UusLtx9fIjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5), [www](http://brendanfong.com/7sketches.html)
+* [video playlist](https://www.youtube.com/watch?v=UusLtx9fIjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5)
+* [7Sketches (book)](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
+* [courese website](http://brendanfong.com/7sketches.html)
 
 # 2020-01-28
 [Chapter 1, video 1](https://www.youtube.com/watch?v=UusLtx9fIjs)
@@ -19,4 +21,4 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 
 # 2020-03-03 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf#page=13) (catch-up session)
 
-# 2020-03-10 [Chapter 2, video 1](https://www.youtube.com/watch?v=Cf3tsAeGhBg&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=3)
+# 2020-03-17 [Chapter 2, video 1](https://www.youtube.com/watch?v=Cf3tsAeGhBg&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=3)
