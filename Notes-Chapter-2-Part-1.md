@@ -1,5 +1,19 @@
 #
-How product, coproduct, initial and terminal objects fit into adjunction/adjoint f. (I will elaborate at the end)?
+
+Examples of adjunctions:  
+
+**product -| exponential object**  
+see talk: Adjunctions in Everyday Life - Rúnar Bjarnason  
+Haskell: https://www.youtube.com/watch?v=f-kdpR0BPqo  
+Scala: https://www.youtube.com/watch?v=BLk4DlNZkL8  
+
+**coproduct -| diagonal -| product**  
+Bartosz Milewski The Power of Adjunctions: https://bartoszmilewski.com/2019/09/20/the-power-of-adjunctions/
+
+**Free and Forget**  
+Set -| Monoid  
+Graph -| Category  
+...
  
 #
 **Posets** => order  
@@ -33,7 +47,7 @@ string diagrams for **traced m. cats.** - feedback, trace, (recursion ?)
 string diagrams for **hypergraphs** - relations? (systems composable from subsystems ?) 
 
 #
-In resource theories there are:  
- **discard axiom**: forall a. a <= 1  
- **copy axiom**: forall a. a <= a*a  
+In resource theories there are:   
+**discard axiom**: forall a. a <= 1   
+**copy axiom**: forall a. a <= a*a     
 Do we have such a thing in programming?
