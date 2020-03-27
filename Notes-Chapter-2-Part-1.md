@@ -1,4 +1,5 @@
-#question how product, coproduct, initial and terminal objects fit into adjunction/adjoint f. (I will elaborate at the end)?
+#
+question how product, coproduct, initial and terminal objects fit into adjunction/adjoint f. (I will elaborate at the end)?
  
 #
 **Posets** => order  
