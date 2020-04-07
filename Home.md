@@ -28,7 +28,10 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 
 # 2020-04-07
 [Chapter 2, video 2](https://www.youtube.com/watch?v=DvI3jzFNbEU&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=4)
-* [Piter's notes](Notes-Chapter-2-Part-2)
+* [Piter's notes - (symmetric) monoidal preorders, enriched categories, metric spaces](Notes-Chapter-2-Part-2)
+* enriched categories are used in [Profunctor optics, a categorical update](https://arxiv.org/abs/2001.07488) by 
+Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, Mario Román
+* [calendar with online events around CT](https://teamup.com/ksfss6k4j1bxc8vztb) thanks to [Ivano](https://github.com/ivanopagano)
 
 # 2020-04-14
 [7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
