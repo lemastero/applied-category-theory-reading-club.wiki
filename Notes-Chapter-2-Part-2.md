@@ -35,8 +35,9 @@ Monoidal preorder (P, ≤, e, ⊗) is **symmetric** when:
 
 Let V = (P, ≤, e, ⊗) be a symmetric monoidal preorder (SMP) then a [**V-category**](https://ncatlab.org/nlab/show/enriched+category) is a
 * set V of objects
-* function c: V x V -> P
-such that
+* function c: V x V -> P  
+
+such that  
 * e ≤ c(x,x) (**identity condition**)
 * c(x,y) ⊗ c(y,z) ≤ c(x,z) (**composition condition**)
 
@@ -58,6 +59,7 @@ TODO table
 A [**metric space**](https://ncatlab.org/nlab/show/metric+space) is:
 * a set X
 * a function d: (X,X) -> [0,∞)  
+
 such that:  
 * d(x,x) = 0
 * d(x,y) = d(y,x)
