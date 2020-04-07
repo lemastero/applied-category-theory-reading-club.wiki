@@ -20,14 +20,15 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 [Ivano's Notes](chapter1-notes-ivano)
 
 # 2020-03-24
-[Chapter 2, video 1](https://www.youtube.com/watch?v=Cf3tsAeGhBg&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=3)
-[Piter's notes](Notes-Chapter-2-Part-1)
+[Chapter 2, video 1](https://www.youtube.com/watch?v=Cf3tsAeGhBg&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=3)  
+* [Piter's notes](Notes-Chapter-2-Part-1)
 
 # 2020-03-31
 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf) (catch-up session)
 
 # 2020-04-07
 [Chapter 2, video 2](https://www.youtube.com/watch?v=DvI3jzFNbEU&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=4)
+* [Piter's notes](Notes-Chapter-2-Part-2)
 
 # 2020-04-14
-* [7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
+[7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
