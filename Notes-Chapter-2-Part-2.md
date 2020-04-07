@@ -1,4 +1,6 @@
-A **poset** is a preorder that obeys:
+# Symmetric monoidal preorder
+
+A [**poset**](https://ncatlab.org/nlab/show/1-poset) is a [preorder](https://ncatlab.org/nlab/show/preorder) that obeys:
 * if x ≤ y and y ≤ x then x = y (**antisymmetry** condition) 
 
 Fact:
@@ -28,3 +30,45 @@ Wiring diagrams for monoidal preorder (P, ≤, e, ⊗)
 
 Monoidal preorder (P, ≤, e, ⊗) is **symmetric** when:
 * a ⊗ b ≤ b ⊗ a (**symmetry condition**).
+
+# Enriched categories
+
+Let V = (P, ≤, e, ⊗) be a symmetric monoidal preorder (SMP) then a [**V-category**](https://ncatlab.org/nlab/show/enriched+category) is a
+* set V of objects
+* function c: V x V -> P
+such that
+* e ≤ c(x,x) (**identity condition**)
+* c(x,y) ⊗ c(y,z) ≤ c(x,z) (**composition condition**)
+
+Examples of V-categories:
+* when V is Bool - we have Bool enriched category - Can we get where we want?
+* when V is Cost - we have Cost enriched category - How much it will cost?
+* when V is Set (power set?) - we have Set enriched category - How many ways there is? 
+
+Preorders are Bool-enriched categories.
+TODO picture Mango, Peach, Strawbery, Banana  
+TODO table  
+
+(TODO In a way we have a **change of base** ?)
+
+# Metric spaces
+
+A [**metric space**](https://ncatlab.org/nlab/show/metric+space) is:
+* a set X
+* a function d: (X,X) -> [0,∞)  
+such that:  
+* d(x,x) = 0
+* d(x,y) = d(y,x)
+* d(x,y) + d(y,z) >= d(x,z)
+
+Examples:
+* [Euclidean distance](https://en.wikipedia.org/wiki/Euclidean_distance) on R<sup>2</sup>
+* effort to get from one place to another is not symmetric - when you go downhill and uphill
+* walking distance
+* [Hausdorff distance](https://en.wikipedia.org/wiki/Hausdorff_distance)
+
+
+
+... in logic ... subobject clasifier ... TODO
+
+
