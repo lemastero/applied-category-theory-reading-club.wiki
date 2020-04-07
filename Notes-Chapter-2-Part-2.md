@@ -51,6 +51,8 @@ TODO table
 
 (TODO In a way we have a **change of base** ?)
 
+... in logic ... subobject clasifier ... TODO
+
 # Metric spaces
 
 A [**metric space**](https://ncatlab.org/nlab/show/metric+space) is:
@@ -67,8 +69,12 @@ Examples:
 * walking distance
 * [Hausdorff distance](https://en.wikipedia.org/wiki/Hausdorff_distance)
 
-
-
-... in logic ... subobject clasifier ... TODO
+A **cost category** ([**Lawvere metric space**](
+https://ncatlab.org/nlab/show/metric+space#LawvereMetricSpace)) is:
+* a set X
+* a function d: (X,X) -> [0,∞)  
+such that
+* 0 >= d(x,x)
+* d(x,y) + d(y,z) >= d(x,z)
 
 
