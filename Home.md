@@ -28,3 +28,6 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 
 # 2020-04-07
 [Chapter 2, video 2](https://www.youtube.com/watch?v=DvI3jzFNbEU&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=4)
+
+# 2020-04-14
+* [7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
