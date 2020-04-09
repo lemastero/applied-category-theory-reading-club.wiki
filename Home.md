@@ -1,7 +1,8 @@
 Topos Institute - Applied Category Theory MIT Course 18.S097
 * [video playlist](https://www.youtube.com/watch?v=UusLtx9fIjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5)
 * [7Sketches (book)](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
-* [courese website](http://brendanfong.com/7sketches.html)
+* [John Baez lectures - chapters: 1 - 4](https://www.azimuthproject.org/azimuth/show/Applied+Category+Theory+Course)
+* [courese website - exercises](http://brendanfong.com/7sketches.html)
 
 # 2020-01-28
 [Chapter 1, video 1](https://www.youtube.com/watch?v=UusLtx9fIjs)
