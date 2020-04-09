@@ -80,6 +80,13 @@ Example
 TODO
 
 More:
+* A tale of two functors or: How I learned to stop worrying and love data and control [blog post tweag.io](https://www.tweag.io/posts/2020-01-16-data-vs-control.html)
+
+* Enriched Categories - Bartosz Milewski [blog post Bartosz Milewski's Programming Cafe](https://bartoszmilewski.com/2017/05/13/enriched-categories/)
+
 * Profunctor optics, a categorical update - Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, Mario Roman [arxiv](https://arxiv.org/abs/2001.07488) ([pdf](https://arxiv.org/pdf/2001.07488.pdf))
 
 * Metric spaces, generalized logic and closed categories - F. W. Lawvere [TAC reprint](http://www.tac.mta.ca/tac/reprints/articles/1/tr1abs.html) ([pdf](http://www.tac.mta.ca/tac/reprints/articles/1/tr1.pdf))
+
+* Mike Stay, Lucius Gregory Meredith - Logic as a distributive law [arxiv](https://arxiv.org/abs/1610.02247),
+Representing operational semantics with enriched Lawvere theories [arxiv](https://arxiv.org/abs/1704.03080)
