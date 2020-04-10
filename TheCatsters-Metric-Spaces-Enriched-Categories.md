@@ -78,15 +78,18 @@ Example
 ## [Metric spaces and enriched categories 3](https://www.youtube.com/watch?v=kMSt_Ci54BE)
 
 TODO
+Enriched natural transformations
 
 More:
-* A tale of two functors or: How I learned to stop worrying and love data and control [blog post tweag.io](https://www.tweag.io/posts/2020-01-16-data-vs-control.html)
+* A tale of two functors or: How I learned to stop worrying and love data and control, tweag.io [(blog post)](https://www.tweag.io/posts/2020-01-16-data-vs-control.html)
 
-* Enriched Categories - Bartosz Milewski [blog post Bartosz Milewski's Programming Cafe](https://bartoszmilewski.com/2017/05/13/enriched-categories/)
+* Enriched Categories - Bartosz Milewski, Bartosz Milewski's Programming Cafe [(blog post)](https://bartoszmilewski.com/2017/05/13/enriched-categories/)
 
 * Profunctor optics, a categorical update - Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, Mario Roman [arxiv](https://arxiv.org/abs/2001.07488) ([pdf](https://arxiv.org/pdf/2001.07488.pdf))
 
 * Metric spaces, generalized logic and closed categories - F. W. Lawvere [TAC reprint](http://www.tac.mta.ca/tac/reprints/articles/1/tr1abs.html) ([pdf](http://www.tac.mta.ca/tac/reprints/articles/1/tr1.pdf))
 
-* Mike Stay, Lucius Gregory Meredith - Logic as a distributive law [arxiv](https://arxiv.org/abs/1610.02247),
-Representing operational semantics with enriched Lawvere theories [arxiv](https://arxiv.org/abs/1704.03080)
+* Mike Stay, Lucius Gregory Meredith - Logic as a distributive law [arxiv](https://arxiv.org/abs/1610.02247) [(pdf)](https://arxiv.org/pdf/1610.02247.pdf),
+Representing operational semantics with enriched Lawvere theories [arxiv](https://arxiv.org/abs/1704.03080) [(pdf)](https://arxiv.org/pdf/1704.03080.pdf)
+
+* PERT charts, project planning, and enriched categories - Natalie Stewart [(video 1)](https://www.youtube.com/watch?v=F92J9J_MADA) [(video 2)](https://www.youtube.com/watch?v=BEt9wK-cs7M)
