@@ -35,5 +35,5 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, Mario Román
 * [calendar with online events around CT](https://teamup.com/ksfss6k4j1bxc8vztb) thanks to [Ivano](https://github.com/ivanopagano)
 
-# 2020-04-14
+# 2020-04-21
 [7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
