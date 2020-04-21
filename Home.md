@@ -37,3 +37,9 @@ Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Em
 
 # 2020-04-21
 [7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
+* [Partial encoding of chapter 1 & 2 in Scala](https://github.com/lemastero/svarog/pull/2/commits/404436d9cf164bf605e8c456487bae41bd6fb948) (commit with [refactor of laws - introduce helper method to V-Category](https://github.com/lemastero/svarog/commit/36c439a19f2e89ec1a5a9c3d87e069921517c2d7))
+* matrix n-exponent in quantales is like finding page rank - graph theory
+* Markov process & probability as enrichement
+
+# 2020-04-28
+Chapter 3: [video 1](https://www.youtube.com/watch?v=T2vge38STok&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=5) + [video 2](https://www.youtube.com/watch?v=uqxy5MZrQtI&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=6)
