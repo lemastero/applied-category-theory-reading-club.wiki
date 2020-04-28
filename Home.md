@@ -43,3 +43,6 @@ Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Em
 
 # 2020-04-28
 Chapter 3: [video 1](https://www.youtube.com/watch?v=T2vge38STok&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=5) + [video 2](https://www.youtube.com/watch?v=uqxy5MZrQtI&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=6)
+
+# 2020-05-05
+Chapter 4: [video 1](https://www.youtube.com/watch?v=4Uqgsy3zrjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=7) + [video 2](https://www.youtube.com/watch?v=92Xp1z9PwJM&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=8)
