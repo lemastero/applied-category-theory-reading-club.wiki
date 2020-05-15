@@ -4,13 +4,19 @@ Topos Institute - Applied Category Theory MIT Course 18.S097
 * [John Baez lectures - chapters: 1 - 4](https://www.azimuthproject.org/azimuth/show/Applied+Category+Theory+Course)
 * [courese website - exercises](http://brendanfong.com/7sketches.html)
 
-# 2020-01-28
+# Others Category Theory meetups
+
+* Applied Category Theory Munich [meetup](https://www.meetup.com/Applied-Category-Theory-Munich/), [wiki](https://github.com/drever/act-munich) (in German)
+
+# Schedule
+
+## 2020-01-28
 [Chapter 1, video 1](https://www.youtube.com/watch?v=UusLtx9fIjs)
 
-# 2020-02-11
+## 2020-02-11
 [Chapter 1, video 2](https://www.youtube.com/watch?v=2BYl7NgHjvc&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=2)
 
-# 2020-02-25
+## 2020-02-25
 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf#page=13) of Seven Sketches in Compositionality
 
 Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
@@ -20,11 +26,11 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 
 [Ivano's Notes](chapter1-notes-ivano)
 
-# 2020-03-24
+## 2020-03-24
 [Chapter 2, video 1](https://www.youtube.com/watch?v=Cf3tsAeGhBg&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=3)  
 * [Piter's notes](Notes-Chapter-2-Part-1)
 
-# 2020-03-31
+## 2020-03-31
 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf) (catch-up session)
 
 # 2020-04-07
@@ -35,14 +41,14 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Emily Pillmore, Mario Román
 * [calendar with online events around CT](https://teamup.com/ksfss6k4j1bxc8vztb) thanks to [Ivano](https://github.com/ivanopagano)
 
-# 2020-04-21
+## 2020-04-21
 [7Sketches (book) chapter 2](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf)
 * [Partial encoding of chapter 1 & 2 in Scala](https://github.com/lemastero/svarog/pull/2/commits/404436d9cf164bf605e8c456487bae41bd6fb948) (commit with [refactor of laws - introduce helper method to V-Category](https://github.com/lemastero/svarog/commit/36c439a19f2e89ec1a5a9c3d87e069921517c2d7))
 * matrix n-exponent in quantales is like finding page rank - graph theory
 * Markov process & probability as enrichement
 
-# 2020-04-28
+## 2020-04-28
 Chapter 3: [video 1](https://www.youtube.com/watch?v=T2vge38STok&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=5) + [video 2](https://www.youtube.com/watch?v=uqxy5MZrQtI&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=6)
 
-# 2020-05-05
+## 2020-05-19
 Chapter 4: [video 1](https://www.youtube.com/watch?v=4Uqgsy3zrjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=7) + [video 2](https://www.youtube.com/watch?v=92Xp1z9PwJM&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=8)
