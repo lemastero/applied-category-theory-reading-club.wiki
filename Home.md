@@ -6,7 +6,8 @@ Topos Institute - Applied Category Theory MIT Course 18.S097
 
 # Others Category Theory meetups
 
-* Applied Category Theory Munich [meetup](https://www.meetup.com/Applied-Category-Theory-Munich/), [wiki](https://github.com/drever/act-munich) (in German)
+* Applied Category Theory Munich [www](https://www.meetup.com/Applied-Category-Theory-Munich/), [wiki](https://github.com/drever/act-munich) (in German)
+* Maryland Applied Category Theory Group [www](https://mdcats.github.io/), [video](https://mdcats.github.io/pages/Videos.html)
 
 # Schedule
 
