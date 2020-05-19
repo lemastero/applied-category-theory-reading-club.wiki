@@ -62,6 +62,23 @@ cokleisli: F[A] => B
 kleisli: A => F[B]  
 ```
 
+```Haskell
+class Profunctor p where
+  dimap :: (aa -> a) -> (b -> bb) -> p a b -> p aa bb
+
+-- companion
+newtype Cokleisli p a b = Cokleisli { runCokleisli :: p a -> b }
+
+instance Functor p => Profunctor (Cokleisli p) where
+  dimap f g  (Cokleisli p) = Cokleisli (g . p . fmap f)
+
+-- cojoin
+newtype Kleisli p a b = Kleisli { runKleisli :: a -> p b }
+
+instance Functor p => Profunctor (Kleisli p) where
+  dimap f g (Kleisli p) = Kleisli (fmap g . p . f)
+```
+
 ## 2020-05-26
 Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M)
 
