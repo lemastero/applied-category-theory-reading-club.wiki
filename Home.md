@@ -52,4 +52,16 @@ Bryce Clarke, Derek Elkins, Jeremy Gibbons, Fosco Loregian, Bartosz Milewski, Em
 Chapter 3: [video 1](https://www.youtube.com/watch?v=T2vge38STok&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=5) + [video 2](https://www.youtube.com/watch?v=uqxy5MZrQtI&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=6)
 
 ## 2020-05-19
-Chapter 4: [video 1](https://www.youtube.com/watch?v=4Uqgsy3zrjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=7) + [video 2](https://www.youtube.com/watch?v=92Xp1z9PwJM&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=8)
+Chapter 4: [video 1](https://www.youtube.com/watch?v=4Uqgsy3zrjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=7)
+* Topis: `V-profunctor`, `feasibility relations`, `composition of V-profunctors`, `identity V-profunctor`
+* composition is like `def phipsi(p, r) = Q.exists(q => phi(p, q) && psi(q, r))` but exists is more like forall and somehow integrated :)
+* Andrea Censi https://censi.science/ other publications at arxiv [1512.08055](https://arxiv.org/abs/1512.08055), [1609.03103](https://arxiv.org/abs/1609.03103), [2005.04715](https://arxiv.org/abs/2005.04715)
+* companion and cojoin looks like  
+```scala
+cokleisli: F[A] => B  
+kleisli: A => F[B]  
+```
+
+## 2020-05-26
+Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M)
+
