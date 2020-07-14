@@ -34,7 +34,7 @@ Examples of [semilattice](https://ncatlab.org/nlab/show/semilattice):
 ## 2020-03-31
 [Chapter 1](http://math.mit.edu/~dspivak/teaching/sp18/7Sketches.pdf) (catch-up session)
 
-# 2020-04-07
+## 2020-04-07
 [Chapter 2, video 2](https://www.youtube.com/watch?v=DvI3jzFNbEU&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=4)
 * [Piter's notes - (symmetric) monoidal preorders, enriched categories, metric spaces](Notes-Chapter-2-Part-2)
 * [Piter's notes from TheCatsters: Metric Spaces Enriched Categories](TheCatsters-Metric-Spaces-Enriched-Categories)
@@ -79,6 +79,16 @@ instance Functor p => Profunctor (Kleisli p) where
   dimap f g (Kleisli p) = Kleisli (fmap g . p . f)
 ```
 
-## 2020-05-26
+## 2020-06-02
 Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M)
 
+## 2020-06-16
+Instead event [Basic optics: lenses, prisms, and traversals](https://www.47deg.com/academy/2020-06-16-Basic-optics-lenses-prisms-and-traversals-talk/), [(video)](https://www.youtube.com/watch?v=geV8F59q48E)
+
+## 2020-06-02
+Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M)
+
+* [non-regular data types](https://twanvl.nl/blog/haskell/non-regular1)
+
+## 2020-07-14
+Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M)
