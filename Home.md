@@ -92,3 +92,9 @@ Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbon
 
 ## 2020-07-14
 Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M)
+* [nLab - strong monads](https://ncatlab.org/nlab/show/strong+monad)
+
+## 2020-07-23
+Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M) Chapter 4.1-4.2
+* [WIP impl in Scala by lemastero](https://github.com/lemastero/scala_typeclassopedia/pull/232/files)
+* more on existential types: [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf)
