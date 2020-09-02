@@ -98,3 +98,16 @@ Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbon
 Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M) Chapter 4.1-4.2
 * [WIP impl in Scala by lemastero](https://github.com/lemastero/scala_typeclassopedia/pull/232/files)
 * more on existential types: [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf)
+
+## 2020-09-01
+Zuzia: Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/poptics.pdf), [video](https://www.youtube.com/watch?v=sfWzUMViP0M) Chapter 5
+* data lens has profunctor optics: https://github.com/ekmett/lens/pull/923 
+* Chris Penner implemented profunctor optics live on YouTube: https://www.youtube.com/watch?v=i0yMe7UQ9a0
+* Program imperatively using Haskell lenses http://www.haskellforall.com/2013/05/program-imperatively-using-haskell.html
+* Intro To Kaleidoscopes: Optics For Aggregating Data Through Applicatives https://chrispenner.ca/posts/kaleidoscopes
+* [zio-prelude](https://github.com/zio/zio-prelude) talk: https://www.youtube.com/watch?v=OwmHgL9F_9Q
+
+## 2020-09-16
+Tomasz: Relational Algebra by Way of Adjunctions
+* https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf
+* https://www.youtube.com/watch?v=4g86dRKiVyU 
