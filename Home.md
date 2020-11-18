@@ -53,7 +53,7 @@ Chapter 3: [video 1](https://www.youtube.com/watch?v=T2vge38STok&list=PLhgq-BqyZ
 
 ## 2020-05-19
 Chapter 4: [video 1](https://www.youtube.com/watch?v=4Uqgsy3zrjs&list=PLhgq-BqyZ7i5lOqOqqRiS0U5SwTmPpHQ5&index=7)
-* Topis: `V-profunctor`, `feasibility relations`, `composition of V-profunctors`, `identity V-profunctor`
+* Topics: `V-profunctor`, `feasibility relations`, `composition of V-profunctors`, `identity V-profunctor`
 * composition is like `def phipsi(p, r) = Q.exists(q => phi(p, q) && psi(q, r))` but exists is more like forall and somehow integrated :)
 * Andrea Censi https://censi.science/ other publications at arxiv [1512.08055](https://arxiv.org/abs/1512.08055), [1609.03103](https://arxiv.org/abs/1609.03103), [2005.04715](https://arxiv.org/abs/2005.04715)
 * companion and cojoin looks like  
@@ -107,12 +107,16 @@ Zuzia: Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy
 * Intro To Kaleidoscopes: Optics For Aggregating Data Through Applicatives https://chrispenner.ca/posts/kaleidoscopes
 * [zio-prelude](https://github.com/zio/zio-prelude) talk: https://www.youtube.com/watch?v=OwmHgL9F_9Q
 
-## 2020-09-16
-Tomasz: Relational Algebra by Way of Adjunctions
-* https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf
-* https://www.youtube.com/watch?v=4g86dRKiVyU
+## 2020-09-16, 2020-09-01
+Tomasz: Relational Algebra by Way of Adjunctions, [paper](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf), [video](https://www.youtube.com/watch?v=4g86dRKiVyU)
+
+## 2020-10-27
+[RAbWoA](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf) Section 1, fragments from Section 2.4 (adjunctions)   
+[Piter PR with notes](https://github.com/lemastero/applied-category-theory-reading-club/pull/1)  
 
 ## 2020-11-17
+[RAbWoA](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf) Sections 2.1 category, 2.2 functor 2.3 natural transformations up to horizontal composition
+
 * initial object - makes sense as you need dual concept to final (terminal) object
 
 * functor is two different mappings:
@@ -121,7 +125,7 @@ F_Obj(id(A)) = id(F_Obj(A))
 F_Fun(g compose g) = F_Fun(g) compose F_Fun(f)
 ```
 
-* functor coposition is nesting
+* functor composition is nesting
 `F[G[A]]`
 
 * natural transformation
@@ -159,7 +163,7 @@ List[*] ~> Option[*] ~> Either[Throwable, *]
 
 * TODO vertical composition of natural transformations
 
-some encoding: https://github.com/unktomi/stuff/blob/master/containers/AbstractNonsense.scala#L85-L111
+Some Scala encoding of: https://github.com/unktomi/stuff/blob/master/containers/AbstractNonsense.scala#L85-L125
 
 * explanations of Adjuctions  
   - (Runar talk) https://www.youtube.com/watch?v=TNtntlVo4LY  
