@@ -110,4 +110,59 @@ Zuzia: Profunctor optics - use in FP [PDF](https://www.cs.ox.ac.uk/people/jeremy
 ## 2020-09-16
 Tomasz: Relational Algebra by Way of Adjunctions
 * https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf
-* https://www.youtube.com/watch?v=4g86dRKiVyU 
+* https://www.youtube.com/watch?v=4g86dRKiVyU
+
+## 2020-11-17
+* initial object - makes sense as you need dual concept to final (terminal) object
+
+* functor is two different mappings:
+```scala
+F_Obj(id(A)) = id(F_Obj(A))
+F_Fun(g compose g) = F_Fun(g) compose F_Fun(f)
+```
+
+* functor coposition is nesting
+`F[G[A]]`
+
+* natural transformation
+
+ Scala example: headOption
+```scala
+ List(1,2,3) headOption == Option(1)
+ List() headOption == None
+```
+
+ Haskell example:
+```Haskell
+safeHead: [] => Maybe
+```
+
+ * naturality square
+```scala 
+               headOption
+ List(1,2,3) -------------> Option(1)
+   |                           | 
+   | map(_ * 2)                | map(_ * 2)
+   |                           |
+   \/                          \/
+ List(2,6,8) ----------->   Option(2)
+              headOption
+```
+
+* mapping from Bag->Set is like distinct (in Scala/SQL) turns collection into collection without duplicates
+
+* horizontal composition of natural transformations
+
+```scala
+List[*] ~> Option[*] ~> Either[Throwable, *]
+```
+
+* TODO vertical composition of natural transformations
+
+some encoding: https://github.com/unktomi/stuff/blob/master/containers/AbstractNonsense.scala#L85-L111
+
+* explanations of Adjuctions  
+  - (Runar talk) https://www.youtube.com/watch?v=TNtntlVo4LY  
+  - (TheCatsters): https://www.youtube.com/watch?v=loOJxIOmShE&list=PL54B49729E5102248     
+
+* just in case we want to watch sth - I tested https://sync-tube.de/ looks good
