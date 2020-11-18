@@ -122,7 +122,7 @@ Tomasz: Relational Algebra by Way of Adjunctions, [paper](https://www.cs.ox.ac.u
 * functor is two different mappings:
 ```scala
 F_Obj(id(A)) = id(F_Obj(A))
-F_Fun(g compose g) = F_Fun(g) compose F_Fun(f)
+F_Fun(f compose g) = F_Fun(f) compose F_Fun(g)
 ```
 
 * functor composition is nesting
@@ -170,3 +170,6 @@ Some Scala encoding of: https://github.com/unktomi/stuff/blob/master/containers/
   - (TheCatsters): https://www.youtube.com/watch?v=loOJxIOmShE&list=PL54B49729E5102248     
 
 * just in case we want to watch sth - I tested https://sync-tube.de/ looks good
+
+## 2020-12-01
+[RAbWoA](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/reladj.pdf) from horizontal composition at Sections 2.3
